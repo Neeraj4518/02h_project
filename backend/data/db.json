@@ -1,0 +1,195 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@ocean.com",
+      "password": "$2a$10$xUIa3ublB5KLspTez.0//e0.24aOkAIJfhkiH3t78RFvh4Kw.1Lny",
+      "name": "Sarah Ocean",
+      "role": "admin",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+      "title": "System Administrator",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "email": "dev@ocean.com",
+      "password": "$2a$10$IQpl6RGveKcC8spF.KiKiueIFCJ6gwhkLjwijOtXr8qTLl7nwQt0K",
+      "name": "Alex Sunset",
+      "role": "developer",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
+      "title": "Senior Frontend Engineer",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "email": "manager@ocean.com",
+      "password": "$2a$10$uD36Ky/xmbtYnRYqLbzgZuk705Ea9EKGBizTKl14Nn4DqZlk8QKCa",
+      "name": "Elena Breeze",
+      "role": "manager",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Elena",
+      "title": "Product Owner",
+      "status": "Active"
+    },
+    {
+      "id": "4",
+      "email": "guest@ocean.com",
+      "password": "$2a$10$XzmD/rVb7poEr4CqX3FPhOqXbggDQc.JJCGaPF1AioMGzRTQ9vZVC",
+      "name": "Marcus Tide",
+      "role": "guest",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus",
+      "title": "External Auditor",
+      "status": "Inactive"
+    },
+    {
+      "id": "user_1781973825492",
+      "email": "neeraj1901@gmail.com",
+      "password": "$2a$10$dZTSV6nBAtvrlsDXOldO..gxj3YGnkfWO.PwOYFLyTAIiCqqDkY66",
+      "name": "neeraj",
+      "role": "developer",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=neeraj",
+      "title": "Software Engineer",
+      "status": "Active"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "title": "Implement Glassmorphic Mega-Header",
+      "description": "Design the main horizontal sticky navigation pill-menu with backdrop-blur, sunset accent, and horizontal scrolling support.",
+      "status": "in-progress",
+      "priority": "Critical",
+      "category": "Frontend",
+      "dueDate": "2026-06-25",
+      "assigneeId": "2",
+      "createdAt": "2026-06-19T10:00:00.000Z"
+    },
+    {
+      "id": "task_2",
+      "title": "Setup JWT Authentication",
+      "description": "Implement authentication endpoints, password hashing using bcrypt, and Express route protection middleware.",
+      "status": "completed",
+      "priority": "High",
+      "category": "Backend",
+      "dueDate": "2026-06-21",
+      "assigneeId": "3",
+      "createdAt": "2026-06-18T08:30:00.000Z"
+    },
+    {
+      "id": "task_3",
+      "title": "Recharts Dashboard Analytics Integration",
+      "description": "Connect the frontend dashboard with active database statistics using visual line charts and pie charts representing tasks.",
+      "status": "pending",
+      "priority": "Medium",
+      "category": "Frontend",
+      "dueDate": "2026-06-28",
+      "assigneeId": "2",
+      "createdAt": "2026-06-20T11:15:00.000Z"
+    },
+    {
+      "id": "task_4",
+      "title": "Database Seed and FS-Persistence Engine",
+      "description": "Design native fs module functions to interactively load and write state modifications directly to db.json with transaction safety.",
+      "status": "completed",
+      "priority": "High",
+      "category": "Backend",
+      "dueDate": "2026-06-19",
+      "assigneeId": "1",
+      "createdAt": "2026-06-17T14:20:00.000Z"
+    },
+    {
+      "id": "task_5",
+      "title": "System Audit Logging Hooks",
+      "description": "Ensure every task and user operation creates a secure audit entry for the admin oversight panel.",
+      "status": "in-progress",
+      "priority": "Low",
+      "category": "Backend",
+      "dueDate": "2026-06-30",
+      "assigneeId": "1",
+      "createdAt": "2026-06-20T09:00:00.000Z"
+    }
+  ],
+  "team": [
+    {
+      "userId": "1",
+      "productivity": 94,
+      "tasksCompleted": 18,
+      "department": "Engineering Operations"
+    },
+    {
+      "userId": "2",
+      "productivity": 88,
+      "tasksCompleted": 24,
+      "department": "UI Platform Team"
+    },
+    {
+      "userId": "3",
+      "productivity": 91,
+      "tasksCompleted": 15,
+      "department": "Product Management"
+    },
+    {
+      "userId": "4",
+      "productivity": 0,
+      "tasksCompleted": 0,
+      "department": "Compliance"
+    },
+    {
+      "userId": "user_1781973825492",
+      "productivity": 100,
+      "tasksCompleted": 0,
+      "department": "Engineering"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "2",
+      "title": "Task Assigned",
+      "message": "You have been assigned to 'Implement Glassmorphic Mega-Header'.",
+      "read": false,
+      "createdAt": "2026-06-19T10:05:00.000Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "1",
+      "title": "Database Configured",
+      "message": "Database seeds successfully initialized on system start.",
+      "read": true,
+      "createdAt": "2026-06-17T14:25:00.000Z"
+    },
+    {
+      "id": "notif_1781973825497",
+      "userId": "user_1781973825492",
+      "title": "Welcome aboard!",
+      "message": "Hi neeraj, welcome to the Floating Ocean workspace!",
+      "read": false,
+      "createdAt": "2026-06-20T16:43:45.497Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_1",
+      "timestamp": "2026-06-17T14:20:00.000Z",
+      "userId": "1",
+      "userName": "Sarah Ocean",
+      "action": "DB_INIT",
+      "details": "Database persistence engine initial seed setup."
+    },
+    {
+      "id": "log_2",
+      "timestamp": "2026-06-18T08:30:00.000Z",
+      "userId": "3",
+      "userName": "Elena Breeze",
+      "action": "TASK_CREATE",
+      "details": "Created task: Setup JWT Authentication."
+    },
+    {
+      "id": "log_1781973825504_437",
+      "timestamp": "2026-06-20T16:43:45.504Z",
+      "userId": "user_1781973825492",
+      "userName": "neeraj",
+      "action": "USER_REGISTER",
+      "details": "User registered with role: developer"
+    }
+  ]
+}
